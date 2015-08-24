@@ -14,6 +14,7 @@
 - outer-­joystick@1.5x.png<br/>
 - outer-­joystick@2x.png<br/>
 - outer-­joystick@4x.png<br/>
+
 7) Done!
 
 **IMPORTANT:** As of now in order to use this extension, you have to add ALL the images listed
