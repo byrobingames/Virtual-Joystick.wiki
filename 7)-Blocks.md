@@ -52,3 +52,43 @@ Default value of inner radius is half the width of the inner joystick.<br/>
 This block sets the x position, y position, the width and the height of the touch region of a joystick
 with a given id. You can use this block to update the position or/and the size of a touch region of
 an existing joystick.
+
+**Set image to Joystick**<br/>
+![setimageto](http://www.byrobingames.com/stencyl/joystick/blocks/setimageto.png)
+
+This block sets the image of the outer/inner part of a joystick with a given id. Replace “text” with
+your image name. Make sure you have a corresponding image inside the “extras” folder. For
+more info read “How to add other joystick images to your game”. You don’t have to continuously
+use this block, just once is enough!
+
+**Set image transparency of Joystick**<br/>
+![settransparency](http://www.byrobingames.com/stencyl/joystick/blocks/settransparency.png)
+
+This block sets the joystick image transparency for a joystick with a given id. You don’t have to
+continuously use this block, just once is enough!
+
+**Always Hide**<br/>
+![alwayshide](http://www.byrobingames.com/stencyl/joystick/blocks/alwayshide.png)
+
+This block works only with relative joysticks. Since a relative joystick position is not so important,
+using this block you can always hide a relative joystick with a given id when it is idle to save
+some screen space). You don’t have to continuously use this block, just once is enough!
+
+**If mouse is pressed**<br/>
+![ifjsispressed](http://www.byrobingames.com/stencyl/joystick/blocks/ifjsispressed.png)
+
+This block returns TRUE if a joystick with a given id is being pressed, FALSE otherwise.
+
+**Get distance of direction**<br/>
+![getdirection](http://www.byrobingames.com/stencyl/joystick/blocks/getdirection.png)
+
+This block returns the distance or the direction of a joystick with a given id.<br/>
+Distance is always a float number between 0 and 1.<br/>
+Direction is always a float number between 0 and 359.999…<br/>
+Direction = 0 means that the joystick is facing towards right.<br/>
+Direction = 90 means that the joystick is facing down.<br/>
+
+**Get x of y coordinate**<br/>
+![getxy](http://www.byrobingames.com/stencyl/joystick/blocks/getxy.png)
+
+This block returns the x or the y coordinate of the center of a joystick with a given id.
