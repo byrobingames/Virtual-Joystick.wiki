@@ -74,7 +74,7 @@ This block works only with relative joysticks. Since a relative joystick positio
 using this block you can always hide a relative joystick with a given id when it is idle to save
 some screen space). You don’t have to continuously use this block, just once is enough!
 
-**If mouse is pressed**<br/>
+**If Joystick is pressed**<br/>
 ![ifjsispressed](http://www.byrobingames.com/stencyl/joystick/blocks/ifjsispressed.png)
 
 This block returns TRUE if a joystick with a given id is being pressed, FALSE otherwise.
