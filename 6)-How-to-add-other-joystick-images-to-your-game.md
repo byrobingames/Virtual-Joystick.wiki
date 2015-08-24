@@ -9,8 +9,6 @@ Remember to use this scheme:
 - name-­of-­the-­image@2x.png
 - name-­of-­the-­image@4x.png
 
-Do NOT create subfolders inside the “extras” folder!
-
 **Suggestion:** for a game with a base resolution of 480x320 (or 320x480) it is recommended to
 use these sizes for the joystick images:
 
