@@ -5,7 +5,8 @@
 3) Open the “games” folder.<br/>
 4) Open the “name-­of-­your-­game” folder.<br/>
 5) Create a new folder called “extras”. If you already have it, skip 5)<br/>
-6) Add the following images to the folder: Do NOT create subfolders inside the “extras” folder!<br/>
+6) Add the following images to the folder: 
+Do NOT add the images in a subfolders inside the “extras” folder, when you don't use the "Set Image to" block!<br/>
 - inner-­joystick.png<br/>
 - inner-­joystick@1.5x.png<br/>
 - inner-­joystick@2x.png<br/>
