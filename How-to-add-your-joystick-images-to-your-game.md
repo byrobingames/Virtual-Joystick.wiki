@@ -1,0 +1,23 @@
+**How to add your joystick images to your game**<br/>
+
+1) Inside Stencyl, go to the “Welcome Center”.<br/>
+2) Click the “View Games Folder” button in the bottom left corner.<br/>
+3) Open the “games” folder.<br/>
+4) Open the “name-­of-­your-­game” folder.<br/>
+5) Create a new folder called “extras”. If you already have it, skip 5)<br/>
+6) Add the following images to the folder:<br/>
+    inner-­joystick.png
+    inner-­joystick@1.5x.png
+    inner-­joystick@2x.png
+    inner-­joystick@4x.png
+    outer-­joystick.png
+    outer-­joystick@1.5x.png
+    outer-­joystick@2x.png
+    outer-­joystick@4x.png
+7) Done!
+
+**IMPORTANT:** As of now in order to use this extension, you have to add ALL the images listed
+above. Also they MUST have the SAME names.
+
+You can [download an “extras” folder](http://community.stencyl.com/index.php/topic,29026.0.html) which contains simple joystick images from the forum
+thread of this extension. You can copy and paste this folder inside your game’s folder instead of going through steps 5) ~6) of “How to add your joystick images to your game”.
