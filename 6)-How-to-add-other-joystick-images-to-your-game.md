@@ -23,4 +23,4 @@ use these sizes for the joystick images:
 - outer-­joystick@2x.png => 200x200 pixels
 - outer-­joystick@4x.png => 400x400 pixels
 
-![staticJS](http://www.byrobingames.com/stencyl/joystick/StaticJS.png)
+![staticJS](http://www.byrobingames.com/stencyl/joystick/setStaticJS.png)
