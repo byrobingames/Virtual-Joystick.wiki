@@ -98,8 +98,8 @@ This block returns the x or the y coordinate of the center of a joystick with a 
 
 This block returns the outer/inner radius value for a joystick with a given id.
 
-**Get outer/inner radius**<br/>
-![getradius](http://www.byrobingames.com/stencyl/joystick/blocks/getradius.png)
+**Get touch region of a relative joystick**<br/>
+![gettouchregion](http://www.byrobingames.com/stencyl/joystick/blocks/gettouchregion.png)
 
 This block returns
 - The x position of the touch region
@@ -108,3 +108,6 @@ This block returns
 - The height of the touch region
 
 For a relative joystick with a given id
+
+
+
