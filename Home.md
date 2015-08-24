@@ -8,7 +8,6 @@
 
 ## [5) How to add your joystick images to your game](https://github.com/byrobingames/Virtual-Joystick/wiki/5%29-How-to-add-your-joystick-images-to-your-game)
 
-## [6) How to add other joystick images to your game
-](https://github.com/byrobingames/Virtual-Joystick/wiki/6%29-How-to-add-other-joystick-images-to-your-game)
+## [6) How to add other joystick images to your game](https://github.com/byrobingames/Virtual-Joystick/wiki/6%29-How-to-add-other-joystick-images-to-your-game)
 
 ## [7) Blocks](https://github.com/byrobingames/Virtual-Joystick/wiki/7%29-Blocks)
