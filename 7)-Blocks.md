@@ -92,3 +92,19 @@ Direction = 90 means that the joystick is facing down.<br/>
 ![getxy](http://www.byrobingames.com/stencyl/joystick/blocks/getxy.png)
 
 This block returns the x or the y coordinate of the center of a joystick with a given id.
+
+**Get outer/inner radius**<br/>
+![getradius](http://www.byrobingames.com/stencyl/joystick/blocks/getradius.png)
+
+This block returns the outer/inner radius value for a joystick with a given id.
+
+**Get outer/inner radius**<br/>
+![getradius](http://www.byrobingames.com/stencyl/joystick/blocks/getradius.png)
+
+This block returns
+- The x position of the touch region
+- The y position of the touch region
+- The width of the touch region
+- The height of the touch region
+
+For a relative joystick with a given id
