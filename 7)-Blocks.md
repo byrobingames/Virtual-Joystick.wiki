@@ -33,3 +33,22 @@ joystick will be set to the default value when the joystick is idle. Useful when
 face towards a particular direction when the player doesn’t force it to face toward another
 direction. You don’t have to continuously use this block, just once is enough!
 Default value of default direction is 0.
+
+**Set Center of a Joystick**<br/>
+![setcenterjs](http://www.byrobingames.com/stencyl/joystick/blocks/setcenterjs.png)
+
+This block sets the center position of a joystick with a given id.
+
+**Set Radius of a Joystick**<br/>
+![setradiusjs](http://www.byrobingames.com/stencyl/joystick/blocks/setradiusjs.png)
+
+This block sets the inner or the outer radius to a given value for a joystick with a given id.<br/>
+Default value of outer radius is half the width of the outer joystick.<br/>
+Default value of inner radius is half the width of the inner joystick.<br/>
+
+**Set Touch region of a relative Joystick**<br/>
+![settouchregion](http://www.byrobingames.com/stencyl/joystick/blocks/settouchregion.png)
+
+This block sets the x position, y position, the width and the height of the touch region of a joystick
+with a given id. You can use this block to update the position or/and the size of a touch region of
+an existing joystick.
