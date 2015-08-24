@@ -6,14 +6,14 @@
 4) Open the “name-­of-­your-­game” folder.<br/>
 5) Create a new folder called “extras”. If you already have it, skip 5)<br/>
 6) Add the following images to the folder:<br/>
-    inner-­joystick.png<br/>
-    inner-­joystick@1.5x.png<br/>
-    inner-­joystick@2x.png<br/>
-    inner-­joystick@4x.png<br/>
-    outer-­joystick.png<br/>
-    outer-­joystick@1.5x.png<br/>
-    outer-­joystick@2x.png<br/>
-    outer-­joystick@4x.png<br/>
+- inner-­joystick.png<br/>
+- inner-­joystick@1.5x.png<br/>
+- inner-­joystick@2x.png<br/>
+- inner-­joystick@4x.png<br/>
+- outer-­joystick.png<br/>
+- outer-­joystick@1.5x.png<br/>
+- outer-­joystick@2x.png<br/>
+- outer-­joystick@4x.png<br/>
 7) Done!
 
 **IMPORTANT:** As of now in order to use this extension, you have to add ALL the images listed
