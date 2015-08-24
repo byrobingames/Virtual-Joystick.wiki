@@ -21,5 +21,5 @@ use these sizes for the joystick images:
 - outer-­joystick@2x.png => 200x200 pixels
 - outer-­joystick@4x.png => 400x400 pixels
 
-### Setup code in a Scene behavior and Attach to scene, where the joystick must be added!!
+**Setup code in a Scene behavior and Attach to scene, where the joystick must be added!!**
 ![staticJS](http://www.byrobingames.com/stencyl/joystick/setStaticJS.png)
