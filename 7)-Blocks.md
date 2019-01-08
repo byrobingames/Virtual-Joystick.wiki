@@ -62,7 +62,7 @@ more info read “How to add other joystick images to your game”. You don’t 
 use this block, just once is enough!
 
 **Set image transparency of Joystick**<br/>
-![settransparency](http://www.byrobin./stencyl/joystick/blocks/settransparency.png)
+![settransparency](http://www.byrobin.nl/stencyl/joystick/blocks/settransparency.png)
 
 This block sets the joystick image transparency for a joystick with a given id. You don’t have to
 continuously use this block, just once is enough!
