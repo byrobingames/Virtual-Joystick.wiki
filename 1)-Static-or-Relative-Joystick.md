@@ -6,7 +6,7 @@ Static doesn’t mean immovable: you can set a “static” joystick center usin
 joystick” block.
 
 **Setup code in a Scene behavior and Attach to scene, where the joystick must be added!!**<br/>
-![addstaticjoystick](http://www.byrobingames.com/stencyl/joystick/addstaticjoystick.png)
+![addstaticjoystick](http://www.byrobin.nl/stencyl/joystick/addstaticjoystick.png)
 
 ### Relative Joystick
 
@@ -15,4 +15,4 @@ position is relative to the coordinates of mouse or touch first press. A “rela
 only inside its own touch region.
 
 **Setup code in a Scene behavior and Attach to scene, where the joystick must be added!!**<br/>
-![addrelativejoystick](http://www.byrobingames.com/stencyl/joystick/addrelativejoystick.png)
+![addrelativejoystick](http://www.byrobin.nl/stencyl/joystick/addrelativejoystick.png)
